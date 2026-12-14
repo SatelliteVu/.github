@@ -7,5 +7,7 @@ on:
 
 jobs:
   record-sbom:
+    permissions:
+      contents: read
+      id-token: write # pragma: allowlist secret
     uses: satellitevu/sbom/.github/workflows/sbom-recording.reusable.yml@main
-    secrets: inherit # pragma: allowlist secret
